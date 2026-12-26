@@ -6,7 +6,8 @@ esparsas pela cidade. Os pontos ficam no centro de uma célula de ~330 m (a dos 
 para o estado sorteado ser o estado medido.
 
 Parte dos veículos com 2+ pontos faz o caminho no mesmo dia: casa → 0 a 2 câmeras de passagem fixas → trabalho,
-15 a 60 min depois, e às vezes a volta à tarde/noite. É o que gera os trajetos repetidos da aba Padrões.
+15 a 60 min depois, e às vezes a volta à tarde/noite. É o que gera os trajetos repetidos da aba
+Padrões.
 
 Usa um gerador próprio (seed + 1): nenhum número da fase 1 muda.
 """
